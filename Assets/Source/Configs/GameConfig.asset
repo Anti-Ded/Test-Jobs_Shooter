@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4887c03909c35054b90c8d40b0c1bb78, type: 3}
+  m_Name: GameConfig
+  m_EditorClassIdentifier: Assembly-CSharp::GameConfig
+  maxEnemies: 100
+  spawnRate: 20
+  enemySpeed: 4
+  enemyMaxHp: 5
+  spawnRadius: 22
+  enemyCollisionRadius: 0.6
+  bulletFireRate: 20
+  bulletsPerShot: 1
+  bulletDamage: 2
+  bulletSpeed: 18
+  bulletLifetime: 3
+  grenadeFireRate: 3
+  grenadesPerShot: 1
+  grenadeDamage: 4
+  grenadeAoeRadius: 3
+  grenadeSpeed: 10
+  grenadeArcHeight: 5
+  playerSpeed: 6
+  knockbackForce: 4
+  knockbackDuration: 0.15
+  flashDuration: 0.12
